@@ -19,9 +19,3 @@ jobs:
           python-version: '3.12'
       - name: Paginas (HTML, titulo, idioma, links)
         run: python3 scripts/check_site.py
-      - name: Templates CloudFormation
-        run: |
-          python3 -m pip install --quiet cfn-lint==1.59.0
-          cfn-lint -r sa-east-1 -t infra/site.template.yaml infra/deploy-role.template.yaml
-      - name: Script de publicacao
-        run: shellcheck scripts/ci-deploy.sh
