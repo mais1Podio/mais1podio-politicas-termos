@@ -1,6 +1,6 @@
 # ADR-0001: Site estático em S3 com CloudFront, sem backend
 
-**Estado:** aceita. Data não registrada.
+**Estado:** superada por [ADR-0005](0005-hospedagem-so-github-pages.md) (18/12/2026). Data de aceite não registrada.
 
 ## Decisão
 As políticas são páginas estáticas, servidas por CloudFront a partir de um bucket S3 privado.
