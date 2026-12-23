@@ -6,9 +6,10 @@ Hospedagem: **GitHub Pages**, direto do repositório — sem AWS, sem bucket, se
 |---|---|
 | Fonte | branch `main`, raiz do repositório (`index.html`, `privacidade.html`, `termos.html`) |
 | Publicação | automática pelo GitHub Pages a cada push na `main` (`pages-build-deployment`, nativo do GitHub) |
-| URL | `https://mais1podio.github.io/mais1podio-politicas-termos/` |
-| `RUNPASS_PRIVACY_URL` | `https://mais1podio.github.io/mais1podio-politicas-termos/privacidade.html` |
-| `RUNPASS_TERMS_URL` | `https://mais1podio.github.io/mais1podio-politicas-termos/termos.html` |
+| URL | `https://politicas.mais1podio.com.br/` (domínio próprio, via `CNAME`; a URL `mais1podio.github.io/mais1podio-politicas-termos/` antiga agora só redireciona pra cá) |
+| `RUNPASS_PRIVACY_URL` | `https://politicas.mais1podio.com.br/privacidade.html` |
+| `RUNPASS_TERMS_URL` | `https://politicas.mais1podio.com.br/termos.html` |
+| Verificação de domínio | Google Search Console verificado (arquivo `google4c4addf0af70bb7b.html`), necessário pra publicar a tela de consentimento OAuth do Google (login social) em produção — 22/12/2026 |
 
 ## Como funciona
 
