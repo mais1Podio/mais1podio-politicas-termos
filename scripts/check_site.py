@@ -93,7 +93,7 @@ def verificar(arquivo: Path) -> list[str]:
 def main() -> int:
     # google*.html e o arquivo de verificacao do Search Console: conteudo fixo do Google, sem titulo.
     paginas = sorted(p for p in ROOT.glob("*.html") if not p.name.startswith("google"))
-    obrigatorias = {"index.html", "privacidade.html", "termos.html"}
+    obrigatorias = {"index.html", "privacidade.html", "termos.html", "excluir-conta.html", "suporte.html"}
     falhas = [f"falta {n}" for n in sorted(obrigatorias - {p.name for p in paginas})]
     for pagina in paginas:
         falhas += [f"{pagina.name}: {e}" for e in verificar(pagina)]
